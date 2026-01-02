@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form-container {
+    padding: 10px;
+}
+
+table.one td {
+    padding: 5px;
+}
+
+.two {
+    padding-top: 10px;
+}
+
+.save-btn {
+    background-color: skyblue;
+    color: black;
+    width: 100%;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    background-color: #38B6C3;
+}
+
+table.display-table {
+    width: 75%;
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: darkred;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+.second {
+    padding: 5px;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center>
+        <h1>STUDENT FORM</h1>
+    </center>
+
+    <center>
+    <div class="form-container">
+        <form id="studentForm">
+            <table class="one">
+                <tr>
+                    <th>Name</th>
+                    <td><input type="text" id="name" required></td>
+                </tr>
+                <tr>
+                    <th>Age</th>
+                    <td><input type="number" id="age" required></td>
+                </tr>
+                <tr>
+                    <th>Course</th>
+                    <td>
+                        <select id="course">
+                            <option>Python</option>
+                            <option>JavaScript</option>
+                            <option>Java</option>
+                            <option>C++</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th>Gender</th>
+                    <td>
+                        <input type="radio" name="gender" value="Male"> Male
+                        <input type="radio" name="gender" value="Female"> Female
+                    </td>
+                </tr>
+                <tr>
+                    <th>E-mail</th>
+                    <td><input type="email" id="email" placeholder="abc@gmail.com"></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <button onclick="add()" class="save-btn">Save</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+    </center>
+
+    <center>
+    <div class="two">
+        <table class="display-table" id="studentTable">
+            <tr>
+                <th class="second">NAME</th>
+                <th class="second">AGE</th>
+                <th class="second">COURSE</th>
+                <th class="second">GENDER</th>
+                <th class="second">EMAIL</th>
+                <th class="second">ACTION</th>
+            </tr>
+        </table>
+    </div>
+    </center>
+
+    <script src="main.js"></script>
+</body>
+</html>
